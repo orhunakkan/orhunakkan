@@ -1,3 +1,4 @@
+<!-- Profile README for github.com/orhunakkan. Source: this repo. -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
   <img alt="Orhun Akkan, AI QA Engineer and test automation engineer, open to new roles. 8+ years testing web apps with Playwright, Cypress and Selenium." src="assets/header-light.svg" width="100%">
