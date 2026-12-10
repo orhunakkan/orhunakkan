@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title">
+  <title id="title">Orhun Akkan, AI QA Engineer. Open to new roles.</title>
+  <style>
+    .sans { font-family: -apple-system, "Segoe UI", "Helvetica Neue", Ubuntu, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Ubuntu Mono", monospace; }
+  </style>
+  <rect x="1" y="1" width="1198" height="298" rx="18" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+
+  <rect x="56" y="40" width="186" height="30" rx="15" fill="#b9f227" fill-opacity="0.12" stroke="#b9f227" stroke-opacity="0.6"/>
+  <circle cx="75" cy="55" r="5" fill="#b9f227"/>
+  <text x="89" y="60" class="sans" font-size="15" font-weight="600" fill="#d7f77f">Open to new roles</text>
+
+  <text x="56" y="136" class="sans" font-size="54" font-weight="700" fill="#f0f6fc">Orhun Akkan</text>
+  <text x="56" y="176" class="sans" font-size="23" font-weight="600" fill="#b9f227">AI QA Engineer · Test Automation</text>
+  <text x="56" y="220" class="sans" font-size="17" fill="#9198a1">8+ years testing web apps with Playwright, Cypress and Selenium.</text>
+  <text x="56" y="245" class="sans" font-size="17" fill="#9198a1">Now I build with AI agents, and test what they build.</text>
+
+  <rect x="740" y="40" width="404" height="220" rx="12" fill="#161b22" stroke="#30363d"/>
+  <circle cx="762" cy="62" r="5.5" fill="#ff5f57"/>
+  <circle cx="780" cy="62" r="5.5" fill="#febc2e"/>
+  <circle cx="798" cy="62" r="5.5" fill="#28c840"/>
+  <text x="1124" y="67" class="mono" font-size="13" fill="#6e7681" text-anchor="end">test-automation-hub</text>
+  <line x1="740" y1="82" x2="1144" y2="82" stroke="#30363d"/>
+
+  <text class="mono" font-size="15" xml:space="preserve">
+    <tspan x="762" y="114" fill="#9198a1">$ run --app folio --browsers 2</tspan>
+    <tspan x="762" y="148" fill="#b9f227">✓</tspan><tspan fill="#e6edf3"> selenium   </tspan><tspan fill="#9198a1">java</tspan>
+    <tspan x="762" y="176" fill="#b9f227">✓</tspan><tspan fill="#e6edf3"> playwright </tspan><tspan fill="#9198a1">typescript</tspan>
+    <tspan x="762" y="204" fill="#b9f227">✓</tspan><tspan fill="#e6edf3"> cypress    </tspan><tspan fill="#9198a1">javascript</tspan>
+    <tspan x="762" y="238" fill="#6e7681">→ dev.agenticlibrary.app</tspan>
+  </text>
+</svg>
